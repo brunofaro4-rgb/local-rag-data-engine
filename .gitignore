@@ -1,0 +1,15 @@
+# Ignorar ambiente virtual
+.venv/
+env/
+__pycache__/
+
+# Ignorar pastas de dados
+artigos/
+resultados/
+
+# Ignorar ficheiros Word gerados
+*.docx
+*.pdf
+
+# Ignorar lixo do PyCharm
+.idea/
